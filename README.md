@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sumon 👋</h1>
+<h1 align="center">Hi, I'm Mehedi Hasan Sumon 👋</h1>
 <h3 align="center">Senior Android Engineer · Kotlin · Backend · DevOps</h3>
 
 <p align="center">
